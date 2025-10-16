@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Node JS 게시판</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>WEB</h1>
+
+<div id="form-container">
+  <input type="text" id="title" placeholder="제목" />
+  <textarea id="body" placeholder="내용"></textarea>
+  <div id="buttons">
+    <button id="save-btn">등록</button>
+    <button id="cancel-btn" style="display:none;">취소</button>
+  </div>
+</div>
+
+<ul id="posts-list"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
